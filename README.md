@@ -7,7 +7,7 @@ Inspired by [The Unreasonable Effectiveness of HTML](https://thariqs.github.io/h
 ## Installation
 
 ```bash
-npx skills add git@github.com:anthropics/claude-code-skills.git
+npx skills add git@github.com:luopeixiang/html-artifacts.git
 ```
 
 > Requires [Claude Code Skills](https://github.com/vercel-labs/skills) CLI.
